@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Neumorphic Music Player</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="player">
+
+<h3>PLAYING NOW</h3>
+
+<div class="album-container">
+
+<img id="cover"
+src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600"
+alt="Album Cover">
+
+</div>
+
+<h1 id="songTitle">No Song Selected</h1>
+
+<p id="artistName">Upload songs below</p>
+
+<div class="time-container">
+
+<span id="currentTime">0:00</span>
+
+<input
+type="range"
+id="progress"
+value="0"
+min="0"
+max="100">
+
+<span id="duration">0:00</span>
+
+</div>
+
+<div class="controls">
+
+<button id="prev">⏮</button>
+
+<button id="play">▶</button>
+
+<button id="next">⏭</button>
+
+</div>
+
+<div class="extras">
+
+<button id="shuffle">🔀</button>
+
+<button id="repeat">🔁</button>
+
+<button id="favorite">♡</button>
+
+</div>
+
+<div class="upload-box">
+
+<input
+type="file"
+id="songInput"
+accept="audio/*"
+multiple>
+
+</div>
+
+
+<h2>Playlist</h2>
+
+<ul id="playlist"></ul>
+
+<audio id="audio"></audio>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
